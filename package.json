@@ -1,0 +1,21 @@
+{
+	"name": "multi-environment",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy:dev": "wrangler deploy -e dev",
+		"deploy:staging": "wrangler deploy -e staging",
+		"deploy:production": "wrangler deploy -e production",
+		"dev:dev": "wrangler dev -e dev",
+		"dev:staging": "wrangler dev -e staging",
+		"dev:production": "wrangler dev -e production",
+		"test": "vitest",
+		"cf-typegen": "wrangler types"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"typescript": "^5.5.2",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.32.0"
+	}
+}
